@@ -1,0 +1,3 @@
+# Deploy with the MPB and DeathEscrow integration candidates.
+enabled: true
+require-mpb-boundary: true

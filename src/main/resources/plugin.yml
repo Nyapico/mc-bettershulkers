@@ -1,0 +1,10 @@
+name: BetterShulkers
+version: '1.2.5-safe.1'
+main: com.danlegt.bettershulkers.BetterShulkers
+api-version: '1.21'
+authors: [Daniel Legt]
+description: BetterShulkers official fork with source box locking and checked commit
+website: https://github.com/JustKato/BetterShulkers
+permissions:
+  bettershulkers.shulkerboxaccess:
+    default: true
